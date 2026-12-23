@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing | Nick Pettet</title>
+<meta name="description" content="Essays by Nick Pettet on teaching ethics, meaningful work, and civic life.">
+<meta property="og:title" content="Writing | Nick Pettet">
+<meta property="og:description" content="Essays by Nick Pettet on teaching ethics, meaningful work, and civic life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230e8a86'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23f7fbfa' font-family='Georgia'>NP</text></svg>">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Nick Pettet</a>
+    <nav class="nav" aria-label="Main">
+      <a href="teaching.html">Teaching</a>
+      <a href="writing.html" class="active">Writing</a>
+      <a href="library.html">Library</a>
+      <a href="speaking.html">Speaking</a>
+      <a href="work.html">Work with me</a>
+      <a href="about.html">About</a>
+      <a class="btn small" href="https://REPLACE-YOUR-SUBSTACK.substack.com">Subscribe</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Writing</p>
+    <h1>Thinking out loud, in public</h1>
+    <p class="lead">I write about the questions I care about most: how we teach ethics, how people build careers that fit, and what it takes to make a good life and a good city.</p>
+  </div>
+</section>
+
+<section class="tight" id="story">
+  <div class="wrap">
+    <div class="card" style="padding:40px">
+      <div class="split">
+        <div>
+          <p class="eyebrow">My story</p>
+          <h2>The long way here</h2>
+          <p>I'm writing down where I came from, the choices I made, and what I learned along the way, so my son will always have a record of the path that led to him. New chapters go up on Substack.</p>
+          <!-- Link to your Substack section for these stories (Substack: Settings, then Sections). Until then, it points to your main Substack. -->
+          <p><a class="btn" href="https://REPLACE-YOUR-SUBSTACK.substack.com">Read my story on Substack</a></p>
+        </div>
+        <div>
+          <ul class="check" style="margin-top:8px">
+            <li>Growing up and where I come from</li>
+            <li>Starting at community college as a first-gen student</li>
+            <li>The jobs, detours, and reinventions along the way</li>
+            <li>What I've learned, and what I hope he takes from it</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>Latest essays</h2>
+    <!-- Filled automatically from posts.json (updated every 6 hours by GitHub Actions) -->
+    <div id="latest-posts" class="grid" style="margin-top:20px">
+      <div class="card"><p>Loading the latest essays&hellip;</p></div>
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var box = document.getElementById('latest-posts');
+  function esc(s) { var d = document.createElement('div'); d.textContent = s || ''; return d.innerHTML; }
+  fetch('posts.json', {cache: 'no-store'})
+    .then(function (r) { return r.json(); })
+    .then(function (posts) {
+      if (!posts.length) {
+        box.innerHTML = '<div class="card"><h3>First essays coming soon</h3><p>Subscribe below to get them first.</p></div>';
+        return;
+      }
+      box.innerHTML = posts.map(function (p) {
+        var d = new Date(p.date);
+        var when = isNaN(d) ? '' : d.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
+        return '<div class="card"><span class="tag">' + esc(when) + '</span>' +
+               '<h3>' + esc(p.title) + '</h3><p>' + esc(p.preview) + '</p>' +
+               '<a class="more" href="' + esc(p.link) + '">Read on Substack &rarr;</a></div>';
+      }).join('');
+    })
+    .catch(function () {
+      box.innerHTML = '<div class="card"><p>Read the latest essays on <a href="https://REPLACE-YOUR-SUBSTACK.substack.com">Substack</a>.</p></div>';
+    });
+})();
+</script>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>What I write about</h2>
+    <div class="grid" style="margin-top:20px">
+      <div class="card"><span class="tag">Teaching</span><h3>Teaching ethics</h3><p>Classroom activities that work, and what students teach me about moral reasoning.</p></div>
+      <div class="card"><span class="tag">Ethics</span><h3>Everyday ethics</h3><p>Practical ways to think through hard decisions at work and in life.</p></div>
+      <div class="card"><span class="tag">Work</span><h3>Good work &amp; good lives</h3><p>Careers, reinvention, and building a life that fits.</p></div>
+      <div class="card"><span class="tag">Denver</span><h3>Civic life</h3><p>Transit, neighborhoods, and how local decisions get made.</p></div>
+    </div>
+    <p style="margin-top:32px"><a class="btn" href="https://REPLACE-YOUR-SUBSTACK.substack.com/archive">Browse all essays</a></p>
+  </div>
+</section>
+<section class="tight">
+  <div class="wrap">
+    <div class="signup">
+      <div class="split">
+        <div>
+          <h2>Never miss an essay</h2>
+          <p>Notes on teaching, ethics, careers, and doing good work. One thoughtful email at a time, straight to your inbox.</p>
+          <p><a class="btn" href="https://REPLACE-YOUR-SUBSTACK.substack.com">Read on Substack</a></p>
+        </div>
+        <div>
+          <!-- Substack signup embed: replace the URL below with your Substack address + /embed -->
+          <iframe src="https://REPLACE-YOUR-SUBSTACK.substack.com/embed" height="300" frameborder="0" scrolling="no" title="Newsletter signup"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a href="https://REPLACE-YOUR-SUBSTACK.substack.com">Newsletter</a>
+      <a href="https://www.linkedin.com/in/REPLACE-YOUR-LINKEDIN">LinkedIn</a>
+      <a href="https://www.goodreads.com/user/show/REPLACE-YOUR-GOODREADS-ID">Goodreads</a>
+      <a href="mailto:REPLACE-YOUR-EMAIL@example.com">Email</a>
+      <a href="https://www.milehighcareer.com">Mile High Career</a>
+    </div>
+    <div>&copy; <span id="yr">2026</span> Nick Pettet &middot; Denver, Colorado</div>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "reading": [
+    {
+      "title": "Endymion",
+      "author": "Dan Simmons",
+      "category": "Reading now",
+      "why": "",
+      "link": ""
+    },
+    {
+      "title": "A Fabulous Debt",
+      "author": "REPLACE-AUTHOR",
+      "category": "Reading now",
+      "why": "",
+      "link": ""
+    }
+  ],
+  "favorites": [
+    {
+      "title": "REPLACE: Book title",
+      "author": "REPLACE: Author",
+      "category": "Philosophy",
+      "why": "REPLACE: One sentence on why it's a 10/10 for you.",
+      "link": "REPLACE: Goodreads or Bookshop link (or leave empty)"
+    },
+    {
+      "title": "REPLACE: Book title",
+      "author": "REPLACE: Author",
+      "category": "Work & life",
+      "why": "REPLACE: One sentence on why it's a 10/10 for you.",
+      "link": ""
+    },
+    {
+      "title": "REPLACE: Book title",
+      "author": "REPLACE: Author",
+      "category": "Fiction",
+      "why": "REPLACE: One sentence on why it's a 10/10 for you.",
+      "link": ""
+    }
+  ]
+}
